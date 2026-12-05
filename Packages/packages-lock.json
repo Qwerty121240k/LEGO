@@ -153,15 +153,6 @@
       },
       "url": "https://packages.unity.com"
     },
-    "com.unity.lego.materials": {
-      "version": "https://github.com/ESCG-Lewes/com.unity.lego.materials.git",
-      "depth": 0,
-      "source": "git",
-      "dependencies": {
-        "com.unity.render-pipelines.universal": "12.1.2"
-      },
-      "hash": "271526bce2b29891c0397297bc524a2000d0f134"
-    },
     "com.unity.lego.modelimporter": {
       "version": "https://github.com/ESCG-Lewes/com.unity.lego.modelimporter.git",
       "depth": 0,
